@@ -4,6 +4,9 @@
   "license": "Apache-2.0",
   "description": "Claude — an Anthropic-backed local assistant for Cinatra chat.",
   "type": "module",
+  "scripts": {
+    "test": "sh -c 'node --test' --"
+  },
   "files": [
     "cinatra"
   ],
